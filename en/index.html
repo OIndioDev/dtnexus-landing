@@ -89,6 +89,7 @@ details p{margin:0 0 18px;color:var(--muted);font-size:15.5px}
 .final{background:radial-gradient(700px 260px at 50% 0%,rgba(201,162,75,.16),transparent 70%),var(--panel);border:1px solid var(--line);border-radius:24px;padding:52px 22px;text-align:center}
 .final p{color:var(--muted);max-width:52ch;margin:0 auto 24px;font-size:17px}
 footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
+.lead-form{display:grid;gap:12px;max-width:560px;margin:24px auto 0;text-align:left}.lead-form label{display:grid;gap:6px;font-size:14px;color:var(--muted)}.lead-form input,.lead-form select{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit}.lead-form .btn{justify-content:center}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
 footer a{text-decoration:none}
 footer a:hover{color:var(--text)}
@@ -107,14 +108,14 @@ footer a:hover{color:var(--text)}
     <a href="../es/" hreflang="es">Español</a>
     <a href="../" hreflang="pt-BR">Português</a>
   </nav>
-  <a class="btn sm" href="#contact">Start 14-day trial</a>
+  <a class="btn sm" href="#trial-form">Start 14-Day Free Trial</a>
 </div></header>
 <main>
   <div class="hero"><div class="wrap">
     <p class="eyebrow">Management software for the auto trade</p>
     <h1 class="serif">Run your shop floor from <em>one screen</em>.</h1>
     <p class="lead">A Kanban board for every car, work orders, parts inventory and WhatsApp in one system. Every car has its stage, and your whole team sees the same information.</p>
-    <div class="cta"><a class="btn" href="#contact">Start 14-day trial</a><a class="btn ghost" href="#plans">See pricing</a></div>
+    <div class="cta"><a class="btn" href="#trial-form">Start 14-Day Free Trial</a><a class="btn ghost" href="#demo-form">Book a Quick Demo</a></div>
   </div></div>
 
   <section id="how"><div class="wrap">
@@ -122,7 +123,7 @@ footer a:hover{color:var(--text)}
     <h2 class="serif">From first contact to daily use, in three steps</h2>
     <p class="sub">Nothing to install: the system runs in your browser, on computer and phone.</p>
     <div class="steps">
-      <div class="step"><h3>Talk to us</h3><p>Message us on WhatsApp or by e-mail and get access for your free trial.</p></div>
+      <div class="step"><h3>Start online</h3><p>Request your 14-day free trial or book a quick demo with the form below.</p></div>
       <div class="step"><h3>Set up your shop</h3><p>Pick your business type, which sets the stage names on the shop floor board, and add your team.</p></div>
       <div class="step"><h3>Run your day</h3><p>Check cars in, move them through the stages, and keep customers informed on WhatsApp.</p></div>
     </div>
@@ -174,7 +175,7 @@ footer a:hover{color:var(--text)}
     <div style="text-align:center">
       <p class="eyebrow">Pricing</p>
       <h2 class="serif">One price, everything included</h2>
-      <p class="sub" style="margin-left:auto;margin-right:auto">Prices in US dollars, paid by card through Stripe. 14-day free trial, no card required.</p>
+      <p class="sub" style="margin-left:auto;margin-right:auto">United States pricing in US dollars and United Kingdom pricing in pounds sterling, paid by card through Stripe. 14-day free trial, no card required.</p>
     </div>
     <div class="plans">
       <div class="plan">
@@ -182,7 +183,7 @@ footer a:hover{color:var(--text)}
         <div class="price">US$ 149<small> /month</small></div>
         <p class="terms">No lock-in and no penalty. Cancel any time.</p>
         <ul><li>All features</li><li>WhatsApp Web and official Meta API integration</li><li>Mechanic app</li><li>Fixed price, no extra DT Nexus fees</li></ul>
-        <a class="btn ghost block" href="#contact">Start 14-day trial</a>
+        <a class="btn ghost block" href="#trial-form">Start 14-Day Free Trial</a>
       </div>
       <div class="plan hl">
         <span class="badge">BEST VALUE</span>
@@ -190,24 +191,25 @@ footer a:hover{color:var(--text)}
         <div class="price">US$ 129<small> /month</small></div>
         <p class="terms">Billed once: US$ 1,548 for 365 days. No automatic renewal.</p>
         <ul><li>All features</li><li>WhatsApp Web and official Meta API integration</li><li>Mechanic app</li><li>Priority WhatsApp support</li></ul>
-        <a class="btn block" href="#contact">Start 14-day trial</a>
+        <a class="btn block" href="#trial-form">Start 14-Day Free Trial</a>
       </div>
     </div>
     <table class="regions">
       <thead><tr><th>Region</th><th>Monthly</th><th>Annual</th></tr></thead>
       <tbody>
-        <tr><td>United States and English-speaking countries</td><td>US$ 149</td><td>US$ 1,548</td></tr>
+        <tr><td>United States and English-speaking countries</td><td>US$ 149</td><td>US$ 1,548 (US$ 129/month)</td></tr>
+        <tr><td>United Kingdom</td><td>£79</td><td>£828 (£69/month)</td></tr>
         <tr><td>Latin America and Spain</td><td>US$ 39</td><td>US$ 396</td></tr>
       </tbody>
     </table>
-    <p class="fine">Your region is set when you sign up. Meta may charge fees for some WhatsApp API messages on your own business account; DT Nexus does not charge extra for WhatsApp. Based in Brazil? See the <a href="../#planos">prices in reais</a>. Read the <a href="refunds.html">cancellation and refund policy</a>: if you change your mind within 7 days of paying, we refund you.</p>
+    <p class="fine">Your region and currency are set when you sign up: US$ for the United States and English-speaking countries, £ for the United Kingdom, and US$ for Latin America and Spain. All international payments are processed by Stripe. Meta may charge fees for some WhatsApp API messages on your own business account; DT Nexus does not charge extra for WhatsApp. Based in Brazil? See the <a href="../#planos">prices in reais</a>. Read the <a href="refunds.html">cancellation and refund policy</a>: if you change your mind within 7 days of paying, we refund you.</p>
   </div></section>
 
   <section id="faq"><div class="wrap">
     <div style="text-align:center"><p class="eyebrow">FAQ</p><h2 class="serif" style="margin-bottom:30px">Frequently asked questions</h2></div>
     <div class="faq">
       <details><summary>Do I need to install anything?</summary><p>No. The system runs in your browser, on computer and phone. Mechanics also get their own access on their phones.</p></details>
-      <details><summary>Can I try it before paying?</summary><p>Yes. The trial lasts 14 days outside Brazil, with no card required. If you do not subscribe, your account becomes read-only and your data can still be exported.</p></details>
+      <details><summary>Can I try it before paying?</summary><p>Yes. The trial lasts 14 days outside Brazil, with no card required. Brazil has a 30-day trial. International plans are paid by card through Stripe. If you do not subscribe, your account becomes read-only and your data can still be exported.</p></details>
       <details><summary>What languages does it support?</summary><p>English, Spanish and Portuguese. Each person on your team picks the language they prefer.</p></details>
       <details><summary>Is there a contract or automatic renewal?</summary><p>No. The monthly plan has no lock-in, and the annual plan is a single payment for 365 days with no automatic renewal.</p></details>
       <details><summary>Does WhatsApp cost extra?</summary><p>DT Nexus does not charge extra for WhatsApp. With the official Meta API, you use your own Meta business account, and Meta may charge its own fees for some message types. Check Meta's price list before you turn it on.</p></details>
@@ -219,11 +221,24 @@ footer a:hover{color:var(--text)}
   <section id="contact" class="band"><div class="wrap">
     <div class="final">
       <h2 class="serif">Ready to put your shop on the system?</h2>
-      <p>Message us on WhatsApp or by e-mail and start your 14-day trial.</p>
-      <div class="cta" style="justify-content:center">
-        <a class="btn" href="https://wa.me/5592985685906?text=Hello!%20I%20would%20like%20to%20try%20DT%20Nexus%20CRM%20for%20my%20shop.">WhatsApp +55 92 98568-5906</a>
-        <a class="btn ghost" href="mailto:dtpel.empreendimento@gmail.com">dtpel.empreendimento@gmail.com</a>
-      </div>
+      <p>Start your 14-day free trial or book a quick demo. Tell us where to send the access details.</p>
+      <form class="lead-form" id="trial-form">
+        <span id="demo-form"></span>
+        <label>I want to
+          <select name="intent" id="leadIntent">
+            <option value="Start 14-Day Free Trial">Start 14-Day Free Trial</option>
+            <option value="Book a Quick Demo">Book a Quick Demo</option>
+          </select>
+        </label>
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Work e-mail<input name="email" type="email" autocomplete="email" required></label>
+        <label>Shop name<input name="shop" autocomplete="organization" required></label>
+        <button class="btn" type="submit">Send request</button>
+      </form>
+      <script>
+        document.querySelectorAll('a[href="#demo-form"]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('leadIntent').value='Book a Quick Demo';});});
+        document.getElementById('trial-form').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(e.target);var subject=encodeURIComponent(f.get('intent')+' - DT Nexus CRM');var body=encodeURIComponent('Name: '+f.get('name')+'\nE-mail: '+f.get('email')+'\nShop: '+f.get('shop'));window.location.href='mailto:dtpel.empreendimento@gmail.com?subject='+subject+'&body='+body;});
+      </script>
     </div>
   </div></section>
 </main>
