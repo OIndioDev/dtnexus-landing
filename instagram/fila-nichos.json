@@ -154,59 +154,147 @@
   "legenda": "Teste o DT Nexus por 30 dias.\n\nSem instalar nada. Funciona no computador e no celular, em português, espanhol e inglês.\n\n• Sem instalar nada\n• Funciona no computador e no celular\n• Em português, espanhol e inglês\n\nTeste grátis por 30 dias. Link na bio.\n\n#motopecas #oficinademoto #mecanicademoto #gestaodeoficina #manaus"
  },
  {
-  "n": 23,
-  "arquivo": "nichos/n23-funilaria-cta.jpg",
-  "nicho": "funilaria",
-  "tipo": "cta",
-  "legenda": "Teste o DT Nexus por 30 dias.\n\nSem instalar nada. Funciona no computador e no celular, em português, espanhol e inglês.\n\n• Sem instalar nada\n• Funciona no computador e no celular\n• Em português, espanhol e inglês\n\nTeste grátis por 30 dias. Link na bio.\n\n#funilaria #pintura #funilariaepintura #gestaodeoficina #manaus"
+  "n": "23",
+  "arquivo": "captadores/stories-captadores-20261213-s01.png",
+  "arquivos": [
+   "captadores/stories-captadores-20261213-s01.png",
+   "captadores/stories-captadores-20261213-s02.png",
+   "captadores/stories-captadores-20261213-s03.png",
+   "captadores/stories-captadores-20261213-s04.png"
+  ],
+  "frente": "captadores",
+  "formato": "stories",
+  "nicho": "captadores",
+  "tipo": "captadores-stories",
+  "legenda": "",
+  "legendaInterna": "Sequência Stories captadores, variação 1: conhecer dono de oficina, R$ 200 no Pix por anual fechado, registro prévio, QR/WhatsApp OFICINA.",
+  "ciclo": "2026-12-b2b-captadores",
+  "repetir": false
  },
  {
-  "n": 24,
-  "arquivo": "nichos/n24-estetica-cta.jpg",
-  "nicho": "estetica",
-  "tipo": "cta",
-  "legenda": "Teste o DT Nexus por 30 dias.\n\nSem instalar nada. Funciona no computador e no celular, em português, espanhol e inglês.\n\n• Sem instalar nada\n• Funciona no computador e no celular\n• Em português, espanhol e inglês\n\nTeste grátis por 30 dias. Link na bio.\n\n#esteticaautomotiva #detailing #polimento #gestaodeoficina #manaus"
+  "n": "24",
+  "arquivo": "b2b/stories-b2b-20261213-s01.png",
+  "arquivos": [
+   "b2b/stories-b2b-20261213-s01.png",
+   "b2b/stories-b2b-20261213-s02.png",
+   "b2b/stories-b2b-20261213-s03.png",
+   "b2b/stories-b2b-20261213-s04.png"
+  ],
+  "frente": "b2b",
+  "formato": "stories",
+  "nicho": "b2b",
+  "tipo": "b2b-stories",
+  "legenda": "",
+  "legendaInterna": "Sequência Stories B2B, variação 1: cliente que some, retorno preventivo, 30 dias grátis, fundador R$ 129,90/mês para sempre, QR/WhatsApp.",
+  "ciclo": "2026-12-b2b-captadores",
+  "repetir": false
  },
  {
-  "n": 25,
-  "arquivo": "nichos/n25-eletrica-cta.jpg",
-  "nicho": "eletrica",
-  "tipo": "cta",
-  "legenda": "Teste o DT Nexus por 30 dias.\n\nSem instalar nada. Funciona no computador e no celular, em português, espanhol e inglês.\n\n• Sem instalar nada\n• Funciona no computador e no celular\n• Em português, espanhol e inglês\n\nTeste grátis por 30 dias. Link na bio.\n\n#autoeletrica #eletricaautomotiva #gestaodeoficina #mecanica #manaus"
+  "n": "25",
+  "arquivo": "captadores/stories-captadores-20261213-s01.png",
+  "arquivos": [
+   "captadores/stories-captadores-20261213-s01.png",
+   "captadores/stories-captadores-20261213-s02.png",
+   "captadores/stories-captadores-20261213-s03.png",
+   "captadores/stories-captadores-20261213-s04.png"
+  ],
+  "frente": "captadores",
+  "formato": "stories",
+  "nicho": "captadores",
+  "tipo": "captadores-stories",
+  "legenda": "",
+  "legendaInterna": "Sequência Stories captadores, variação 2: conhecer dono de oficina, R$ 200 no Pix por anual fechado, registro prévio, QR/WhatsApp OFICINA.",
+  "ciclo": "2026-12-b2b-captadores",
+  "repetir": false
  },
  {
-  "n": 26,
-  "arquivo": "nichos/n26-autocenter-pergunta.jpg",
-  "nicho": "autocenter",
-  "tipo": "pergunta",
-  "legenda": "O mecânico precisa ir ao balcão para avisar que terminou?\n\nPelo app do mecânico ele atualiza o serviço do celular, e a recepção já vê no painel.\n\nTeste grátis por 30 dias. Link na bio.\n\n#autocenter #oficinamecanica #gestaodeoficina #mecanica #manaus"
+  "n": "26",
+  "arquivo": "b2b/stories-b2b-20261213-s01.png",
+  "arquivos": [
+   "b2b/stories-b2b-20261213-s01.png",
+   "b2b/stories-b2b-20261213-s02.png",
+   "b2b/stories-b2b-20261213-s03.png",
+   "b2b/stories-b2b-20261213-s04.png"
+  ],
+  "frente": "b2b",
+  "formato": "stories",
+  "nicho": "b2b",
+  "tipo": "b2b-stories",
+  "legenda": "",
+  "legendaInterna": "Sequência Stories B2B, variação 2: cliente que some, retorno preventivo, 30 dias grátis, fundador R$ 129,90/mês para sempre, QR/WhatsApp.",
+  "ciclo": "2026-12-b2b-captadores",
+  "repetir": false
  },
  {
-  "n": 27,
-  "arquivo": "nichos/n27-moto-dica.jpg",
-  "nicho": "moto",
-  "tipo": "dica",
-  "legenda": "Peça que mais sai não pode faltar.\n\nFalta de peça atrasa a moto e a venda. Três hábitos simples ajudam.\n\n• Consulte o estoque antes de prometer prazo\n• Defina o estoque mínimo das peças campeãs\n• Reponha antes de acabar, não depois\n\nTeste grátis por 30 dias. Link na bio.\n\n#motopecas #oficinademoto #mecanicademoto #gestaodeoficina #manaus"
+  "n": "27",
+  "arquivo": "captadores/stories-captadores-20261213-s01.png",
+  "arquivos": [
+   "captadores/stories-captadores-20261213-s01.png",
+   "captadores/stories-captadores-20261213-s02.png",
+   "captadores/stories-captadores-20261213-s03.png",
+   "captadores/stories-captadores-20261213-s04.png"
+  ],
+  "frente": "captadores",
+  "formato": "stories",
+  "nicho": "captadores",
+  "tipo": "captadores-stories",
+  "legenda": "",
+  "legendaInterna": "Sequência Stories captadores, variação 3: conhecer dono de oficina, R$ 200 no Pix por anual fechado, registro prévio, QR/WhatsApp OFICINA.",
+  "ciclo": "2026-12-b2b-captadores",
+  "repetir": false
  },
  {
-  "n": 28,
-  "arquivo": "nichos/n28-funilaria-dica.jpg",
-  "nicho": "funilaria",
-  "tipo": "dica",
-  "legenda": "Peça atrasada trava a cabine.\n\nCarro parado esperando peça ocupa vaga e atrasa quem está na fila.\n\n• Veja o que está em Aguardando Peças\n• Cobre o fornecedor antes de o cliente cobrar você\n• Reponha o que mais sai antes de acabar\n\nTeste grátis por 30 dias. Link na bio.\n\n#funilaria #pintura #funilariaepintura #gestaodeoficina #manaus"
+  "n": "28",
+  "arquivo": "b2b/stories-b2b-20261213-s01.png",
+  "arquivos": [
+   "b2b/stories-b2b-20261213-s01.png",
+   "b2b/stories-b2b-20261213-s02.png",
+   "b2b/stories-b2b-20261213-s03.png",
+   "b2b/stories-b2b-20261213-s04.png"
+  ],
+  "frente": "b2b",
+  "formato": "stories",
+  "nicho": "b2b",
+  "tipo": "b2b-stories",
+  "legenda": "",
+  "legendaInterna": "Sequência Stories B2B, variação 3: cliente que some, retorno preventivo, 30 dias grátis, fundador R$ 129,90/mês para sempre, QR/WhatsApp.",
+  "ciclo": "2026-12-b2b-captadores",
+  "repetir": false
  },
  {
-  "n": 29,
-  "arquivo": "nichos/n29-estetica-dica.jpg",
-  "nicho": "estetica",
-  "tipo": "dica",
-  "legenda": "O histórico do carro ajuda a vender o próximo serviço.\n\nQuem sabe o que foi feito e quando, oferece o serviço certo na hora certa.\n\n• Consulte o histórico por cliente e por veículo\n• Lembre o cliente da manutenção\n• Ofereça o que combina com o que ele já fez\n\nTeste grátis por 30 dias. Link na bio.\n\n#esteticaautomotiva #detailing #polimento #gestaodeoficina #manaus"
+  "n": "29",
+  "arquivo": "captadores/stories-captadores-20261213-s01.png",
+  "arquivos": [
+   "captadores/stories-captadores-20261213-s01.png",
+   "captadores/stories-captadores-20261213-s02.png",
+   "captadores/stories-captadores-20261213-s03.png",
+   "captadores/stories-captadores-20261213-s04.png"
+  ],
+  "frente": "captadores",
+  "formato": "stories",
+  "nicho": "captadores",
+  "tipo": "captadores-stories",
+  "legenda": "",
+  "legendaInterna": "Sequência Stories captadores, variação 4: conhecer dono de oficina, R$ 200 no Pix por anual fechado, registro prévio, QR/WhatsApp OFICINA.",
+  "ciclo": "2026-12-b2b-captadores",
+  "repetir": false
  },
  {
-  "n": 30,
-  "arquivo": "nichos/n30-eletrica-pergunta.jpg",
-  "nicho": "eletrica",
-  "tipo": "pergunta",
-  "legenda": "O recado do mecânico chega na recepção?\n\nPelo app do mecânico e pelo chat interno, o aviso vai direto para a O.S. certa.\n\nTeste grátis por 30 dias. Link na bio.\n\n#autoeletrica #eletricaautomotiva #gestaodeoficina #mecanica #manaus"
+  "n": "30",
+  "arquivo": "b2b/stories-b2b-20261213-s01.png",
+  "arquivos": [
+   "b2b/stories-b2b-20261213-s01.png",
+   "b2b/stories-b2b-20261213-s02.png",
+   "b2b/stories-b2b-20261213-s03.png",
+   "b2b/stories-b2b-20261213-s04.png"
+  ],
+  "frente": "b2b",
+  "formato": "stories",
+  "nicho": "b2b",
+  "tipo": "b2b-stories",
+  "legenda": "",
+  "legendaInterna": "Sequência Stories B2B, variação 4: cliente que some, retorno preventivo, 30 dias grátis, fundador R$ 129,90/mês para sempre, QR/WhatsApp.",
+  "ciclo": "2026-12-b2b-captadores",
+  "repetir": false
  }
 ]
