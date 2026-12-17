@@ -57,6 +57,17 @@
   .btn.ghost:hover{border-color:var(--gold);filter:none}
   .btn.sm{padding:9px 16px;font-size:14px}
   .btn.block{display:block;text-align:center}
+  /* botão captador: destaque azul, duas linhas */
+  .btn.captador{background:linear-gradient(135deg,#1e90e8,#0a5cb8);color:#fff;text-align:center;line-height:1.25;box-shadow:0 10px 26px -10px rgba(30,144,232,.75);border:1px solid rgba(140,200,255,.55)}
+  .btn.captador:hover{filter:brightness(1.1)}
+  .btn.captador .l1{display:block;font-size:17px;font-weight:800;letter-spacing:.2px}
+  .btn.captador .l2{display:block;font-size:13.5px;font-weight:600;color:#dcefff;margin-top:2px}
+  .btn.captador.sm{padding:7px 16px;border-radius:12px}
+  .btn.captador.sm .l1{font-size:14.5px}
+  .btn.captador.sm .l2{font-size:11.5px;margin-top:0}
+  .captador-cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;align-items:stretch}
+  .captador-cta .btn.ghost{display:inline-flex;align-items:center;border-color:rgba(140,200,255,.5);color:#cfe8ff}
+  @media(max-width:560px){header .wrap{gap:8px;padding:0 12px}.brand{font-size:15px;gap:7px}.brand small{display:none}.logo{width:32px;height:32px;font-size:14px}header .btn.sm{padding:8px 10px;font-size:12.5px}header .btn.captador.sm{padding:6px 9px}header .btn.captador.sm .l1{font-size:12px;white-space:nowrap}header .btn.captador.sm .l2{font-size:10px;white-space:nowrap}.captador-cta .btn{width:100%}}
 
   /* hero */
   .hero{padding:60px 0 36px;background:radial-gradient(900px 400px at 85% -10%,rgba(201,162,75,.14),transparent 60%)}
@@ -248,7 +259,7 @@
       <a href="#faq">Perguntas</a>
       <a href="#captadores">Captadores</a>
     </nav>
-    <a class="btn sm ghost" href="#captadores">Seja captador</a>
+    <a class="btn sm captador" href="https://crm.dtnexusdev.com.br/captador"><span class="l1">🚀 Seja um captador</span><span class="l2">Área do Captador</span></a>
     <a class="btn sm" href="https://crm.dtnexusdev.com.br/login">Testar 30 dias</a>
   </div>
 </header>
@@ -396,8 +407,10 @@
         <h2 class="serif">Seja um captador. Entre pro nosso time. Lucre com indicação.</h2>
         <p>Captação de elite DT Nexus: não é só abrir a porta, é apresentar, vender e ganhar. Você ganha <strong>R$ 200 no Pix por cada oficina que fechar e pagar o plano anual</strong>. Sem taxa, sem meta, vale para qualquer cidade — e a comissão continua mesmo depois que acabarem as vagas de fundador.</p>
         <p><strong>Como você lucra:</strong> 1) registre o nome da oficina + cidade na sua Área do Captador <strong>antes</strong> de abordar, para proteger sua comissão; 2) depois do registro, aborde o dono, apresente o DT Nexus e venda o plano anual; 3) a oficina fechou e pagou, você recebe os R$ 200 — no Pix confirmado, o repasse é no mesmo dia; no cartão, quando o valor estiver disponível. Depois do fechamento, nosso suporte ensina o cliente a usar o sistema.</p>
-        <a class="btn" href="https://crm.dtnexusdev.com.br/captador">Quero ser captador — cadastrar agora</a>
-        <a class="btn ghost" href="https://crm.dtnexusdev.com.br/captador">Já sou captador — entrar na minha área</a>
+        <div class="captador-cta">
+          <a class="btn captador" href="https://crm.dtnexusdev.com.br/captador"><span class="l1">🚀 Seja um captador</span><span class="l2">Área do Captador · ganhe R$ 200 por anual fechado</span></a>
+          <a class="btn ghost" href="https://crm.dtnexusdev.com.br/captador">Já sou captador — entrar na minha área</a>
+        </div>
       </div>
     </div>
   </section>
