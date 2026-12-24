@@ -41,6 +41,17 @@ nav a:hover{color:var(--text)}
 .btn.ghost:hover{border-color:var(--gold)}
 .btn.sm{padding:9px 16px;font-size:14px}
 .btn.block{display:block;text-align:center}
+/* partner (captador) button: blue highlight, two lines, same as PT */
+.btn.captador{background:linear-gradient(135deg,#1e90e8,#0a5cb8);color:#fff;text-align:center;line-height:1.25;box-shadow:0 10px 26px -10px rgba(30,144,232,.75);border:1px solid rgba(140,200,255,.55)}
+.btn.captador:hover{filter:brightness(1.1)}
+.btn.captador .l1{display:block;font-size:17px;font-weight:800;letter-spacing:.2px}
+.btn.captador .l2{display:block;font-size:13.5px;font-weight:600;color:#dcefff;margin-top:2px}
+.btn.captador.sm{padding:7px 16px;border-radius:12px}
+.btn.captador.sm .l1{font-size:14.5px}
+.btn.captador.sm .l2{font-size:11.5px;margin-top:0}
+.captador-cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;align-items:stretch}
+.captador-cta .btn.ghost{display:inline-flex;align-items:center;border-color:rgba(140,200,255,.5);color:#cfe8ff}
+@media(max-width:560px){header .btn.captador.sm{padding:6px 9px}header .btn.captador.sm .l1{font-size:12px;white-space:nowrap}header .btn.captador.sm .l2{font-size:10px;white-space:nowrap}.captador-cta .btn{width:100%;justify-content:center}}
 .hero{padding:70px 0 54px;background:radial-gradient(900px 400px at 85% -10%,rgba(201,162,75,.14),transparent 60%)}
 .eyebrow{color:var(--gold2);font-size:13px;letter-spacing:.8px;text-transform:uppercase;margin:0 0 10px}
 h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:0 0 18px;max-width:20ch}
@@ -134,9 +145,11 @@ footer a:hover{color:var(--text)}
     <a href="#precios">Precios</a>
     <a href="#transparencia">Transparencia</a>
     <a href="#preguntas">Preguntas</a>
+    <a href="#aliados">Aliados</a>
     <a href="../en/" hreflang="en">English</a>
     <a href="../" hreflang="pt-BR">Português</a>
   </nav>
+  <a class="btn sm captador" href="https://crm.dtnexusdev.com.br/captador"><span class="l1">🚀 Sea un aliado</span><span class="l2">Área del Aliado</span></a>
   <a class="btn sm" href="#contacto">Probar 14 días</a>
 </div></header>
 <main>
@@ -268,6 +281,19 @@ footer a:hover{color:var(--text)}
       <details><summary>¿WhatsApp tiene un costo extra?</summary><p>DT Nexus no cobra nada extra por WhatsApp. Con la API oficial de Meta usted usa su propia cuenta de negocio de Meta, y Meta puede cobrar tarifas propias por algunos tipos de mensaje. Revise la lista de precios de Meta antes de activarla.</p></details>
       <details><summary>¿Los datos de mi taller están separados de los de otros talleres?</summary><p>Sí. Cada taller tiene sus propios datos, aislados de los demás.</p></details>
       <details><summary>¿Qué soporte recibo?</summary><p>El soporte funciona de lunes a viernes, de 8:00 a 18:00, hora de Manaos (UTC-4). Plan anual: primera respuesta en hasta 2 horas hábiles por WhatsApp. Plan mensual: primera respuesta en hasta 1 día hábil por correo o WhatsApp.</p></details>
+    </div>
+  </div></section>
+
+  <section id="aliados"><div class="wrap">
+    <div class="final">
+      <h2 class="serif">Sea un aliado comercial. Únase a nuestro equipo. Gane trayendo talleres.</h2>
+      <p>Programa de aliados de DT Nexus: no es solo abrir la puerta, es presentar, vender y ganar. Usted gana una comisión por cada plan anual pagado de un taller que traiga. Sin cuotas, sin metas, válido para cualquier ciudad.</p>
+      <p><strong>Cómo gana:</strong> 1) registre el nombre del taller + la ciudad en su Área del Aliado <strong>antes</strong> de abordarlo, para proteger su comisión; 2) después del registro, aborde al dueño, presente DT Nexus y venda el plan anual; 3) cuando el taller se suscriba y pague, usted gana su comisión. Después de la venta, nuestro equipo de soporte le enseña al cliente a usar el sistema.</p>
+      <div class="captador-cta">
+        <a class="btn captador" href="https://crm.dtnexusdev.com.br/captador"><span class="l1">🚀 Sea un aliado</span><span class="l2">Área del Aliado · gana una comisión por cada plan anual pagado</span></a>
+        <a class="btn ghost" href="https://crm.dtnexusdev.com.br/captador">Ya soy aliado — entrar a mi área</a>
+      </div>
+      <p class="fine"><strong>Recomiende y gane:</strong> ¿ya es suscriptor de DT Nexus? También puede recomendar otros talleres y ganar una comisión por cada plan anual pagado. Su código de recomendación, aplicado antes del primer pago, es la prueba de la recomendación.</p>
     </div>
   </div></section>
 

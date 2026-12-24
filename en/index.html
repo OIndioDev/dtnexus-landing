@@ -41,6 +41,17 @@ nav a:hover{color:var(--text)}
 .btn.ghost:hover{border-color:var(--gold)}
 .btn.sm{padding:9px 16px;font-size:14px}
 .btn.block{display:block;text-align:center}
+/* partner (captador) button: blue highlight, two lines, same as PT */
+.btn.captador{background:linear-gradient(135deg,#1e90e8,#0a5cb8);color:#fff;text-align:center;line-height:1.25;box-shadow:0 10px 26px -10px rgba(30,144,232,.75);border:1px solid rgba(140,200,255,.55)}
+.btn.captador:hover{filter:brightness(1.1)}
+.btn.captador .l1{display:block;font-size:17px;font-weight:800;letter-spacing:.2px}
+.btn.captador .l2{display:block;font-size:13.5px;font-weight:600;color:#dcefff;margin-top:2px}
+.btn.captador.sm{padding:7px 16px;border-radius:12px}
+.btn.captador.sm .l1{font-size:14.5px}
+.btn.captador.sm .l2{font-size:11.5px;margin-top:0}
+.captador-cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;align-items:stretch}
+.captador-cta .btn.ghost{display:inline-flex;align-items:center;border-color:rgba(140,200,255,.5);color:#cfe8ff}
+@media(max-width:560px){header .btn.captador.sm{padding:6px 9px}header .btn.captador.sm .l1{font-size:12px;white-space:nowrap}header .btn.captador.sm .l2{font-size:10px;white-space:nowrap}.captador-cta .btn{width:100%;justify-content:center}}
 .hero{padding:70px 0 54px;background:radial-gradient(900px 400px at 85% -10%,rgba(201,162,75,.14),transparent 60%)}
 .eyebrow{color:var(--gold2);font-size:13px;letter-spacing:.8px;text-transform:uppercase;margin:0 0 10px}
 h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:0 0 18px;max-width:20ch}
@@ -135,9 +146,11 @@ footer a:hover{color:var(--text)}
     <a href="#plans">Pricing</a>
     <a href="#transparency">Transparency</a>
     <a href="#faq">FAQ</a>
+    <a href="#partners">Partners</a>
     <a href="../es/" hreflang="es">Español</a>
     <a href="../" hreflang="pt-BR">Português</a>
   </nav>
+  <a class="btn sm captador" href="https://crm.dtnexusdev.com.br/captador"><span class="l1">🚀 Become a partner</span><span class="l2">Partner Area</span></a>
   <a class="btn sm" href="#trial-form">Start 14-Day Free Trial</a>
 </div></header>
 <main>
@@ -269,6 +282,19 @@ footer a:hover{color:var(--text)}
       <details><summary>Does WhatsApp cost extra?</summary><p>DT Nexus does not charge extra for WhatsApp. With the official Meta API, you use your own Meta business account, and Meta may charge its own fees for some message types. Check Meta's price list before you turn it on.</p></details>
       <details><summary>Is my shop's data separate from other shops?</summary><p>Yes. Each shop has its own data, isolated from all others.</p></details>
       <details><summary>What support do I get?</summary><p>Support runs Monday to Friday, 8 am to 6 pm Manaus time (UTC-4). Annual plan: first reply within 2 business hours by WhatsApp. Monthly plan: first reply within 1 business day by e-mail or WhatsApp.</p></details>
+    </div>
+  </div></section>
+
+  <section id="partners"><div class="wrap">
+    <div class="final">
+      <h2 class="serif">Become a partner. Join our team. Earn by bringing shops in.</h2>
+      <p>The DT Nexus partner program: this is not just opening the door — you present it, sell it and earn a commission for every paid annual plan from an auto repair shop you bring in. No fees, no quotas, open to any city.</p>
+      <p><strong>How you earn:</strong> 1) register the shop name + city in your Partner Area <strong>before</strong> you approach them, to protect your commission; 2) after registering, approach the owner, present DT Nexus and sell the annual plan; 3) once the shop signs up and pays, you earn your commission. After the sale, our support team teaches the customer how to use the system.</p>
+      <div class="captador-cta">
+        <a class="btn captador" href="https://crm.dtnexusdev.com.br/captador"><span class="l1">🚀 Become a partner</span><span class="l2">Partner Area · earn a commission for every paid annual plan</span></a>
+        <a class="btn ghost" href="https://crm.dtnexusdev.com.br/captador">I'm already a partner — open my area</a>
+      </div>
+      <p class="fine"><strong>Refer and earn:</strong> already a DT Nexus subscriber? You can refer other shops too and earn a commission for every paid annual plan. Your referral code, applied before the first payment, is proof of the referral.</p>
     </div>
   </div></section>
 
