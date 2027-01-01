@@ -77,6 +77,12 @@ section{padding:62px 0}
 .shot figcaption{padding:12px 16px;color:var(--muted);font-size:14.5px;border-top:1px solid var(--line)}
 .shot figcaption b{color:var(--text)}
 .plans{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));max-width:860px;margin:0 auto}
+.plans.trio{grid-template-columns:repeat(3,1fr);max-width:1120px;align-items:stretch;margin-top:14px}
+.plans.trio .plan{display:flex;flex-direction:column}
+.plans.trio .plan .btn{margin-top:auto}
+.plans.trio .plan.hl{transform:scale(1.03);z-index:1;box-shadow:0 0 0 1px rgba(201,162,75,.25),0 24px 60px -24px rgba(201,162,75,.45)}
+.plans.trio .plan.hl .badge{left:50%;transform:translateX(-50%);white-space:nowrap}
+@media(max-width:920px){.plans.trio{grid-template-columns:1fr;max-width:520px}.plans.trio .plan.hl{transform:none}}
 .plan{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:30px;position:relative}
 .plan.hl{border-color:var(--gold);background:linear-gradient(180deg,rgba(201,162,75,.09),var(--panel) 45%)}
 .badge{position:absolute;top:-12px;left:28px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--gold-ink);font-weight:800;font-size:12px;padding:4px 12px;border-radius:99px}
@@ -194,7 +200,7 @@ footer a:hover{color:var(--text)}
   <section id="funciones"><div class="wrap">
     <p class="eyebrow">Funciones</p>
     <h2 class="serif">Todo lo que el taller necesita, incluido en cada plan</h2>
-    <p class="sub">Cada etapa de la atención queda registrada, desde el primer contacto del cliente hasta la entrega del vehículo. Los dos planes tienen todas las funciones, y WhatsApp Web y la integración con la API oficial de Meta vienen incluidos.</p>
+    <p class="sub">Cada etapa de la atención queda registrada, desde el primer contacto del cliente hasta la entrega del vehículo. Todos los planes tienen todas las funciones, y WhatsApp Web y la integración con la API oficial de Meta vienen incluidos.</p>
     <div class="grid">
       <div class="card"><h3>Clientes potenciales y embudo</h3><p>Siga a cada cliente potencial, desde el presupuesto hasta el servicio cerrado.</p></div>
       <div class="card"><h3>Tablero del patio</h3><p>Una vista Kanban con un carril por etapa, para saber siempre dónde está cada vehículo.</p></div>
@@ -227,7 +233,7 @@ footer a:hover{color:var(--text)}
       <h2 class="serif">Un solo precio, todo incluido</h2>
       <p class="sub" style="margin-left:auto;margin-right:auto">Precios en dólares estadounidenses, con pago por tarjeta mediante Stripe. 14 días de prueba gratis, sin tarjeta.</p>
     </div>
-    <div class="plans">
+    <div class="plans trio">
       <div class="plan">
         <h3>Mensual</h3>
         <div class="price">US$ 39<small> /mes</small></div>
@@ -236,12 +242,19 @@ footer a:hover{color:var(--text)}
         <a class="btn ghost block" href="#contacto">Empezar 14 días gratis</a>
       </div>
       <div class="plan hl">
-        <span class="badge">MEJOR PRECIO</span>
-        <h3>Anual</h3>
-        <div class="price">US$ 33<small> /mes</small></div>
-        <p class="terms">Se paga una sola vez: US$ 396 por 365 días. Sin renovación automática.</p>
-        <ul><li>Todas las funciones</li><li>WhatsApp Web e integración con la API oficial de Meta</li><li>App del mecánico</li><li>Soporte prioritario por WhatsApp</li></ul>
+        <span class="badge">ELECCIÓN INTELIGENTE · TALLER FUNDADOR</span>
+        <h3>Taller Fundador</h3>
+        <div class="price">US$ 39<small> /mes</small></div>
+        <p class="terms"><strong>Precio fijo para siempre</strong> mientras la suscripción siga activa — solo 10 lugares en Latinoamérica, con un blasón dorado exclusivo de fundador en el sistema, con su número de lugar. Sin descuento: el beneficio es el precio fijo para siempre y el blasón. El lugar solo se asegura cuando se confirma el primer pago.</p>
+        <ul><li>Todas las funciones</li><li>WhatsApp Web e integración con la API oficial de Meta</li><li>App del mecánico</li><li>Blasón dorado de fundador con su número de lugar</li></ul>
         <a class="btn block" href="#contacto">Empezar 14 días gratis</a>
+      </div>
+      <div class="plan">
+        <h3>Anual</h3>
+        <div class="price">US$ 396<small> /año</small></div>
+        <p class="terms">Se paga una sola vez: US$ 396 por 365 días (US$ 33/mes). Sin renovación automática.</p>
+        <ul><li>Todas las funciones</li><li>WhatsApp Web e integración con la API oficial de Meta</li><li>App del mecánico</li><li>Soporte prioritario por WhatsApp</li></ul>
+        <a class="btn ghost block" href="#contacto">Empezar 14 días gratis</a>
       </div>
     </div>
     <table class="regions">
