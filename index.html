@@ -151,6 +151,13 @@
 
   /* pricing */
   .plans{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));max-width:860px;margin:0 auto}
+  .plans.trio{grid-template-columns:repeat(3,1fr);max-width:1120px;align-items:stretch;margin-top:14px}
+  .plans.trio .plan{display:flex;flex-direction:column}
+  .plans.trio .plan .btn{margin-top:auto}
+  .plans.trio .plan.hl{transform:scale(1.03);z-index:1}
+  .plans.trio .plan.hl:hover{transform:scale(1.03) translateY(-4px)}
+  .plans.trio .plan.hl .badge{left:50%;transform:translateX(-50%);white-space:nowrap}
+  @media(max-width:920px){.plans.trio{grid-template-columns:1fr;max-width:520px}.plans.trio .plan.hl{transform:none}.plans.trio .plan.hl:hover{transform:translateY(-4px)}}
   .plan{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:30px;position:relative}
   .plan{background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015)),var(--panel);border-color:rgba(255,255,255,.1);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 18px 40px -24px rgba(0,0,0,.9);transition:transform .25s,box-shadow .25s}
   .plan:hover{transform:translateY(-4px)}
@@ -343,26 +350,30 @@
       <div style="text-align:center">
         <p class="eyebrow">Planos</p>
         <h2 class="serif">Um preço só, com tudo incluso</h2>
-        <p class="sub" style="margin-left:auto;margin-right:auto">Os dois planos têm todos os recursos. O WhatsApp Web e a integração com a API oficial da Meta vêm liberados, sem taxa extra do DT Nexus.</p>
+        <p class="sub" style="margin-left:auto;margin-right:auto">Os três caminhos têm todos os recursos — e o do meio é a escolha esperta enquanto houver vaga de fundador. O WhatsApp Web e a integração com a API oficial da Meta vêm liberados, sem taxa extra do DT Nexus. Teste de 30 dias, sem cartão.</p>
       </div>
-      <div class="plans">
+      <div class="plans trio">
         <div class="plan">
           <h3>Mensal</h3>
           <div class="price">R$ 199,90<small> /mês</small></div>
-          <p class="terms">Sem fidelidade e sem multa. Cancele quando quiser.</p>
-          <p class="terms"><strong>Preço de fundador:</strong> os primeiros 10 assinantes pagam R$ 129,90/mês para sempre, enquanto mantiverem a assinatura. A vaga é garantida no pagamento confirmado — disponibilidade confirmada no cadastro.</p>
+          <p class="terms">Preço normal. Sem fidelidade e sem multa. Cancele quando quiser.</p>
           <ul><li>Todos os recursos do sistema</li><li>WhatsApp Web e integração com a API oficial da Meta</li><li>App do mecânico</li><li>Mensalidade fixa, sem taxa extra do DT Nexus</li></ul>
           <a class="btn ghost block" href="https://crm.dtnexusdev.com.br/login">Começar o teste de 30 dias</a>
         </div>
         <div class="plan hl">
-          <span class="badge">12 MESES DE ACESSO</span>
-          <h3>Anual</h3>
-          <div class="price">R$ 170,00<small> /mês</small></div>
-          <p class="terms">(Total de R$ 2.040,00, o mesmo valor no Pix e no cartão)</p>
-          <p class="terms">Ou em até 12x de R$ 170,00 no cartão de crédito, sem acréscimo.</p>
-          <p class="terms"><strong>Anual fundador:</strong> os primeiros 10 assinantes fecham o primeiro ano por R$ 1.299,00 integral — paga 10 meses, leva 12, com 2 meses grátis por validar o produto como fundador. No Pix à vista ou em até 12x de R$ 108,25 no cartão pelo mesmo total, com suporte prioritário. A renovação anual é R$ 1.558,80 para sempre, enquanto mantiverem a assinatura. A vaga é garantida no pagamento confirmado.</p>
-          <ul><li>Todos os recursos do sistema</li><li>WhatsApp Web e integração com a API oficial da Meta</li><li>App do mecânico</li><li>Preço fixo por 12 meses, sem taxa extra do DT Nexus</li></ul>
+          <span class="badge">ESCOLHA ESPERTA · FUNDADOR</span>
+          <h3>Fundador mensal</h3>
+          <div class="price">R$ 129,90<small> /mês</small></div>
+          <p class="terms"><strong>Para sempre, enquanto mantiver a assinatura</strong> — só para os primeiros 10 assinantes. A vaga é garantida no pagamento confirmado; disponibilidade confirmada no cadastro.</p>
+          <ul><li>Todos os recursos do sistema</li><li>WhatsApp Web e integração com a API oficial da Meta</li><li>App do mecânico</li><li>Preço de fundador travado, sem taxa extra do DT Nexus</li></ul>
           <a class="btn block" href="https://crm.dtnexusdev.com.br/login">Começar o teste de 30 dias</a>
+        </div>
+        <div class="plan">
+          <h3>Anual fundador</h3>
+          <div class="price">R$ 1.299,00<small> /1º ano</small></div>
+          <p class="terms">Paga 10 meses, leva 12 — 2 meses grátis por validar o produto como fundador. No Pix à vista ou em até 12x de R$ 108,25 no cartão pelo mesmo total, com suporte prioritário. A renovação anual é R$ 1.558,80 para sempre, enquanto mantiver a assinatura. A vaga é garantida no pagamento confirmado.</p>
+          <ul><li>Todos os recursos do sistema</li><li>WhatsApp Web e integração com a API oficial da Meta</li><li>App do mecânico</li><li>12 meses de acesso, sem taxa extra do DT Nexus</li></ul>
+          <a class="btn ghost block" href="https://crm.dtnexusdev.com.br/login">Começar o teste de 30 dias</a>
         </div>
       </div>
       <p class="fine">Plano mensal por Pix ou cartão. Plano anual: R$ 2.040,00 no Pix à vista ou em até 12x de R$ 170,00 no cartão, o mesmo total nas duas formas, com acesso por 365 dias. As tarifas da API oficial do WhatsApp, quando houver, são cobradas pela Meta na conta do seu negócio.</p>
